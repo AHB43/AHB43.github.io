@@ -5,84 +5,112 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Abdul Hayee Butt's portfolio, featuring software projects, programming skills and contact information.">
     <title>Abdul Hayee Butt | Software Development &amp; AI</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-    <header id="home">
-        <h1>Abdul Hayee Butt</h1>
-        <p>Computer Science Graduate <span>• Software Development &amp; AI</span></p>
+<body id="home">
+    <header class="container">
+        <a class="logo" href="#home" aria-label="Abdul Hayee Butt, home">AHB<span>.</span></a>
         <nav aria-label="Main navigation">
             <a href="#about">About</a>
             <a href="#projects">Projects</a>
             <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
+            <a class="button" href="#contact">Contact <span aria-hidden="true">↗</span></a>
         </nav>
     </header>
 
-    <main>
-        <section id="about">
-            <h2>About me</h2>
-            <div class="profile">
-                <img src="profile_picture.jpeg" alt="Portrait of Abdul Hayee Butt" width="200">
-                <p>
-                    I'm Abdul Hayee, a computer science graduate interested in artificial intelligence
-                    and software development. I enjoy learning new tools by building projects.
+    <main class="container">
+        <section id="about" class="hero" aria-label="About me">
+            <div>
+                <p class="label">Computer science graduate</p>
+                <h1>Abdul Hayee <br>Butt<span>.</span></h1>
+                <p class="intro">
+                    I'm interested in artificial intelligence and software development.
+                    I work with Python, Java and C++, and I'm learning web development during my internship.
                 </p>
-                <p>For my internship, I'm starting with the web fundamentals behind this portfolio.</p>
+                <div class="actions">
+                    <a class="button" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+                    <a class="link" href="https://github.com/AHB43">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.53-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.18a4.63 4.63 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.31c0 .32.22.69.83.57A12 12 0 0 0 12 0Z"/>
+                        </svg>
+                        GitHub <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+            <div class="portrait">
+                <img src="profile-web.jpg" alt="Abdul Hayee Butt standing by a sunlit brick wall" width="900" height="1200">
+                <svg class="star" viewBox="0 0 100 100" aria-hidden="true">
+                    <path stroke="currentColor" stroke-width="11" d="M50 0V100 M0 50H100 M25 7L75 93 M7 25L93 75 M7 75L93 25 M25 93L75 7"/>
+                </svg>
             </div>
         </section>
 
         <section id="projects">
-            <h2>Projects</h2>
+            <h2>Projects<span>.</span></h2>
             <article class="project-card">
-                <h3>Personal portfolio</h3>
-                <p>
-                    I built this single-page site to share my work as I progress through my internship.
-                    I used semantic HTML to organize the page and linked each section from the navigation bar.
-                </p>
-                <a href="https://github.com/AHB43/AHB43.github.io">View the portfolio source on GitHub</a>
-                <button type="button" popovertarget="project-tools">Show project tools</button>
-                <div id="project-tools" popover>
-                    <h4>Tools used for this portfolio</h4>
-                    <ul>
-                        <li>HTML for page structure</li>
-                        <li>Git for tracking changes</li>
-                        <li>GitHub for hosting the repository</li>
-                    </ul>
-                    <button type="button" popovertarget="project-tools" popovertargetaction="hide">Close</button>
+                <div class="preview" aria-hidden="true">
+                    <div class="browser">
+                        <strong>Abdul Hayee<br>Butt<span>.</span></strong>
+                        <img src="profile-web.jpg" alt="" loading="lazy">
+                    </div>
+                </div>
+                <div class="details">
+                    <p class="label">HTML &amp; CSS</p>
+                    <h3>Personal portfolio</h3>
+                    <p>My first internship project. I built this page with semantic HTML and used Flexbox and Grid to adapt the layout to different screen sizes.</p>
+                    <div class="actions">
+                        <a class="link" href="https://github.com/AHB43/AHB43.github.io">View source ↗</a>
+                        <button type="button" popovertarget="project-tools">Project tools +</button>
+                    </div>
+                    <div id="project-tools" popover>
+                        <h4>Project tools</h4>
+                        <ul>
+                            <li>HTML for page structure</li>
+                            <li>CSS for layout and styling</li>
+                            <li>Git for tracking changes</li>
+                            <li>GitHub for hosting the repository</li>
+                        </ul>
+                        <button type="button" popovertarget="project-tools" popovertargetaction="hide">Close</button>
+                    </div>
                 </div>
             </article>
         </section>
 
         <section id="skills">
-            <h2>Technical skills</h2>
-            <h3>Programming languages</h3>
-            <ul>
-                <li>Python</li>
-                <li>Java</li>
-                <li>C++</li>
-            </ul>
-
-            <h3>What I plan to learn next</h3>
-            <ol>
-                <li>React for building interactive interfaces</li>
-                <li>Django for developing web applications in Python</li>
-                <li>FastAPI for creating APIs</li>
-            </ol>
-        </section>
-
-        <section id="contact">
-            <h2>Contact me</h2>
-            <address>
-                <a href="mailto:ab347180@gmail.com">ab347180@gmail.com</a>
-                <a href="https://github.com/AHB43">GitHub profile</a>
-            </address>
+            <h2>Technical skills<span>.</span></h2>
+            <div class="skills-grid">
+                <div>
+                    <h3>Programming languages</h3>
+                    <ul class="languages">
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Learning next</h3>
+                    <ol>
+                        <li>React for interactive interfaces</li>
+                        <li>Django for Python web applications</li>
+                        <li>FastAPI for building APIs</li>
+                    </ol>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2027 Abdul Hayee Butt</p>
-        <a href="#home">Back to top</a>
+    <footer id="contact">
+        <div class="container">
+            <h2>Get in touch<span>.</span></h2>
+            <address class="actions">
+                <a href="mailto:ab347180@gmail.com">ab347180@gmail.com ↗</a>
+                <a href="https://github.com/AHB43">GitHub ↗</a>
+            </address>
+            <div class="copyright">
+                <p>&copy; 2027 Abdul Hayee Butt</p>
+                <a href="#home">Back to top ↑</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>

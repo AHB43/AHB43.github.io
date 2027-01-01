@@ -1,0 +1,393 @@
+﻿/* Page defaults */
+:root {
+    --paper: #faf8f2;
+    --ink: #21221e;
+    --muted: #595953;
+    --accent: #e65527;
+    --line: #d6d4ca;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, h1, h2, h3, h4, p, ul, ol {
+    margin: 0;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.65 "Segoe UI", Arial, sans-serif;
+}
+
+.container {
+    width: min(86%, 70rem);
+    margin: 0 auto;
+}
+
+section, footer {
+    padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+header, section {
+    border-bottom: 1px solid var(--line);
+}
+
+h1, h2, .browser strong {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    letter-spacing: -0.065em;
+    line-height: 0.96;
+}
+
+h1 {
+    font-size: clamp(4rem, 8.1vw, 6.8rem);
+    margin: 1.4rem 0;
+}
+
+h2 {
+    font-size: clamp(2.8rem, 5vw, 4.6rem);
+    margin-bottom: 2rem;
+}
+
+h3, h4 {
+    font-size: 1.4rem;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+    margin-bottom: 1rem;
+}
+
+h1 span, h2 span, .logo span, strong span, .star {
+    color: var(--accent);
+}
+
+/* Navigation and interactive states */
+header, nav, .actions, .copyright, .button, .link {
+    display: flex;
+    align-items: center;
+}
+
+header, .copyright {
+    justify-content: space-between;
+}
+
+header {
+    padding: 1.25rem 0;
+}
+
+nav {
+    gap: clamp(1rem, 3vw, 3rem);
+}
+
+a, button {
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 150ms, background-color 150ms;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    background: transparent;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+a:hover, button:hover {
+    color: #ac3916;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 5px;
+}
+
+a:active, button:active {
+    transform: translateY(2px);
+}
+
+.logo {
+    font-size: 1.85rem;
+    font-weight: 800;
+    letter-spacing: -0.08em;
+}
+
+.button {
+    gap: 1rem;
+    border-radius: 2rem;
+    background: var(--ink);
+    color: white;
+    padding: 0.8rem 1.5rem;
+}
+
+nav .button {
+    padding: 0.55rem 1.25rem;
+}
+
+.button:hover {
+    background: #b63e18;
+    color: white;
+}
+
+.button span {
+    font-size: 1.25rem;
+    line-height: 1;
+}
+
+.actions {
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    margin-top: 2rem;
+}
+
+.link {
+    gap: 0.45rem;
+}
+
+/* Hero */
+.hero {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    align-items: center;
+    gap: 6%;
+    min-height: 72vh;
+}
+
+.label {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font: bold 0.8rem/1.5 Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+.label::before {
+    content: "";
+    width: 2.4rem;
+    height: 2px;
+    background: var(--accent);
+}
+
+.intro {
+    max-width: 30rem;
+    font-size: 1.13rem;
+    color: var(--muted);
+}
+
+.portrait {
+    position: relative;
+    margin-right: 1rem;
+}
+
+.portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 12px 12px 0 #efc6ac;
+}
+
+.star {
+    position: absolute;
+    top: -7%;
+    right: -10%;
+    width: 24%;
+    transform: rotate(12deg);
+}
+
+/* Project card and miniature browser preview */
+.project-card, .skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.project-card {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.preview {
+    display: grid;
+    place-items: center;
+    padding: 10%;
+    background: #efc6ac;
+}
+
+.browser {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--paper);
+    padding: 12% 7% 7%;
+    border-radius: 0.5rem;
+    box-shadow: 0 12px 24px #50261026;
+    width: 100%;
+}
+
+.browser::before {
+    content: "•••";
+    position: absolute;
+    top: 0;
+    left: 6%;
+    width: 88%;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    border-bottom: 1px solid var(--line);
+}
+
+.browser strong {
+    font-size: min(2.6vw, 2.2rem);
+}
+
+.browser img {
+    width: 38%;
+    border-radius: 3px;
+}
+
+.details {
+    padding: clamp(1.5rem, 4vw, 4rem);
+    align-self: center;
+    color: var(--muted);
+}
+
+.details h3 {
+    font-size: 2rem;
+    margin-top: 1rem;
+    color: var(--ink);
+}
+
+.details .actions {
+    color: var(--ink);
+}
+
+[popover] {
+    background: var(--paper);
+    color: var(--ink);
+    border: none;
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 90%;
+}
+
+[popover]::backdrop {
+    background: #16171199;
+}
+
+[popover] ul, ol {
+    padding-left: 1.4rem;
+}
+
+[popover] button {
+    margin-top: 1rem;
+}
+
+/* Skills and footer */
+.skills-grid {
+    gap: 2rem;
+}
+
+.languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    list-style: none;
+    padding: 0;
+}
+
+.languages li {
+    border: 1px solid var(--line);
+    padding: 0.4rem 1rem;
+    border-radius: 2rem;
+}
+
+ol li::marker {
+    color: #ac3916;
+}
+
+footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding-bottom: 2rem;
+}
+
+footer a:hover {
+    color: #efc6ac;
+}
+
+address {
+    font-style: normal;
+}
+
+.copyright {
+    margin-top: 4rem;
+    border-top: 1px solid #ffffff40;
+    padding-top: 1.5rem;
+    font-size: 0.9rem;
+}
+
+/* Stack columns when the text and portrait need more room */
+@media (max-width: 48rem) {
+    .hero, .project-card, .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        gap: 3rem;
+    }
+
+    h1 {
+        font-size: 14vw;
+    }
+
+    .portrait {
+        width: min(92%, 24rem);
+        justify-self: center;
+    }
+
+    .browser strong {
+        font-size: 5vw;
+    }
+
+    .actions {
+        column-gap: 1.2rem;
+    }
+}
+
+@media (max-width: 36rem) {
+    header {
+        flex-direction: column;
+        padding: 0.7rem 0 1rem;
+        gap: 0.5rem;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        font-size: 0.9rem;
+        gap: 0.3rem;
+    }
+
+    nav .button, .button {
+        padding: 0.6rem 0.85rem;
+        gap: 0.4rem;
+    }
+
+    .label {
+        font-size: 0.7rem;
+    }
+
+    .copyright {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
